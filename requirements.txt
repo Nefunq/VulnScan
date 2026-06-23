@@ -1,0 +1,17 @@
+requests>=2.28.0
+python-nmap>=0.7.1
+shodan>=1.28.0
+
+
+# Create a vrtual environment and run:
+
+# pip install -r requirements.txt
+
+# sudo apt update && sudo apt install nmap
+
+
+# You’ll need to register for free API keys:
+
+# Shodan: https://account.shodan.io/register
+
+# Vulners: https://vulners.com/register
